@@ -17,6 +17,10 @@ macOS menu bar app for downloading files from **Telegram** (public post links or
 | Requirement | Notes |
 |-------------|--------|
 | macOS | 15.0+ |
+
+https://github.com/user-attachments/assets/8db4489d-a412-46e5-99da-1be03cda1d43
+
+
 | Xcode | Current Xcode from the Mac App Store (for building from source) |
 | Apple ID | Free Apple ID is enough to sign the app for **your own Mac** in Xcode |
 | Telegram | API ID and API hash from Telegram’s API / developer page |
