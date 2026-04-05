@@ -1,0 +1,497 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1A0000000000000000000001 /* StreamDropApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A1000000000000000000001 /* StreamDropApp.swift */; };
+		1A0000000000000000000002 /* TelegramClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A1000000000000000000002 /* TelegramClient.swift */; };
+		1A0000000000000000000003 /* YtDlpClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A1000000000000000000003 /* YtDlpClient.swift */; };
+		1A0000000000000000000004 /* DownloadManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A1000000000000000000004 /* DownloadManager.swift */; };
+		1A0000000000000000000005 /* SpeedTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A1000000000000000000005 /* SpeedTracker.swift */; };
+		1A0000000000000000000006 /* DownloadTask.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A1000000000000000000006 /* DownloadTask.swift */; };
+		1A0000000000000000000007 /* AuthState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A1000000000000000000007 /* AuthState.swift */; };
+		1A0000000000000000000008 /* Platform.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A1000000000000000000008 /* Platform.swift */; };
+		1A0000000000000000000009 /* MenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A1000000000000000000009 /* MenuBarView.swift */; };
+		1A000000000000000000000A /* AuthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A100000000000000000000A /* AuthView.swift */; };
+		1A000000000000000000000B /* DownloadQueueView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A100000000000000000000B /* DownloadQueueView.swift */; };
+		1A000000000000000000000C /* DownloadRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A100000000000000000000C /* DownloadRowView.swift */; };
+		1A000000000000000000000D /* AddDownloadSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A100000000000000000000D /* AddDownloadSheet.swift */; };
+		1A000000000000000000000E /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A100000000000000000000E /* SettingsView.swift */; };
+		1A000000000000000000000F /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A100000000000000000000F /* KeychainHelper.swift */; };
+		1A0000000000000000000010 /* FormatHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A1000000000000000000010 /* FormatHelper.swift */; };
+		1A0000000000000000000011 /* NSOpenPanel+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A1000000000000000000011 /* NSOpenPanel+Extension.swift */; };
+		1A0000000000000000000012 /* yt-dlp in Resources */ = {isa = PBXBuildFile; fileRef = 1A1000000000000000000012 /* yt-dlp */; };
+		1A0000000000000000000013 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1A1000000000000000000016 /* Assets.xcassets */; };
+		1A0000000000000000000018 /* AppIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = 1A1000000000000000000018 /* AppIcon.icns */; };
+		1A0000000000000000000014 /* Color+Hex.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A1000000000000000000017 /* Color+Hex.swift */; };
+		1A0000000000000000000019 /* LaunchAtLogin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A1000000000000000000019 /* LaunchAtLogin.swift */; };
+		1C0000000000000000000001 /* AppIntents.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1C0000000000000000000002 /* AppIntents.framework */; };
+		1C0000000000000000000003 /* ServiceManagement.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1C0000000000000000000004 /* ServiceManagement.framework */; };
+		6FC0FF472F8026A4005C9AF1 /* TDLibKit in Frameworks */ = {isa = PBXBuildFile; productRef = 1B0000000000000000000002 /* TDLibKit */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1A1000000000000000000001 /* StreamDropApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreamDropApp.swift; sourceTree = "<group>"; };
+		1A1000000000000000000002 /* TelegramClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TelegramClient.swift; sourceTree = "<group>"; };
+		1A1000000000000000000003 /* YtDlpClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YtDlpClient.swift; sourceTree = "<group>"; };
+		1A1000000000000000000004 /* DownloadManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadManager.swift; sourceTree = "<group>"; };
+		1A1000000000000000000005 /* SpeedTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeedTracker.swift; sourceTree = "<group>"; };
+		1A1000000000000000000006 /* DownloadTask.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadTask.swift; sourceTree = "<group>"; };
+		1A1000000000000000000007 /* AuthState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthState.swift; sourceTree = "<group>"; };
+		1A1000000000000000000008 /* Platform.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Platform.swift; sourceTree = "<group>"; };
+		1A1000000000000000000009 /* MenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarView.swift; sourceTree = "<group>"; };
+		1A100000000000000000000A /* AuthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthView.swift; sourceTree = "<group>"; };
+		1A100000000000000000000B /* DownloadQueueView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadQueueView.swift; sourceTree = "<group>"; };
+		1A100000000000000000000C /* DownloadRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadRowView.swift; sourceTree = "<group>"; };
+		1A100000000000000000000D /* AddDownloadSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddDownloadSheet.swift; sourceTree = "<group>"; };
+		1A100000000000000000000E /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		1A100000000000000000000F /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelper.swift; sourceTree = "<group>"; };
+		1A1000000000000000000010 /* FormatHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormatHelper.swift; sourceTree = "<group>"; };
+		1A1000000000000000000011 /* NSOpenPanel+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NSOpenPanel+Extension.swift"; sourceTree = "<group>"; };
+		1A1000000000000000000012 /* yt-dlp */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.executable"; path = "yt-dlp"; sourceTree = "<group>"; };
+		1A1000000000000000000018 /* AppIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = AppIcon.icns; sourceTree = "<group>"; };
+		1A1000000000000000000013 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		1A1000000000000000000014 /* StreamDrop.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = StreamDrop.entitlements; sourceTree = "<group>"; };
+		1A1000000000000000000015 /* StreamDrop.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StreamDrop.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1A1000000000000000000016 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1A1000000000000000000017 /* Color+Hex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Hex.swift"; sourceTree = "<group>"; };
+		1A1000000000000000000019 /* LaunchAtLogin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchAtLogin.swift; sourceTree = "<group>"; };
+		1C0000000000000000000002 /* AppIntents.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppIntents.framework; path = System/Library/Frameworks/AppIntents.framework; sourceTree = SDKROOT; };
+		1C0000000000000000000004 /* ServiceManagement.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ServiceManagement.framework; path = System/Library/Frameworks/ServiceManagement.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1A2000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6FC0FF472F8026A4005C9AF1 /* TDLibKit in Frameworks */,
+				1C0000000000000000000001 /* AppIntents.framework in Frameworks */,
+				1C0000000000000000000003 /* ServiceManagement.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1A3000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				1A3000000000000000000002 /* StreamDrop */,
+				1A3000000000000000000003 /* Products */,
+				6FC0FF482F8026A4005C9AF1 /* Recovered References */,
+			);
+			sourceTree = "<group>";
+		};
+		1A3000000000000000000002 /* StreamDrop */ = {
+			isa = PBXGroup;
+			children = (
+				1A1000000000000000000001 /* StreamDropApp.swift */,
+				1A1000000000000000000016 /* Assets.xcassets */,
+				1A3000000000000000000004 /* Core */,
+				1A3000000000000000000005 /* Models */,
+				1A3000000000000000000006 /* Views */,
+				1A3000000000000000000007 /* Helpers */,
+				1A3000000000000000000008 /* Resources */,
+				1A1000000000000000000013 /* Info.plist */,
+				1A1000000000000000000014 /* StreamDrop.entitlements */,
+			);
+			path = StreamDrop;
+			sourceTree = "<group>";
+		};
+		1A3000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1A1000000000000000000015 /* StreamDrop.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1A3000000000000000000004 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				1A1000000000000000000002 /* TelegramClient.swift */,
+				1A1000000000000000000003 /* YtDlpClient.swift */,
+				1A1000000000000000000004 /* DownloadManager.swift */,
+				1A1000000000000000000005 /* SpeedTracker.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		1A3000000000000000000005 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				1A1000000000000000000006 /* DownloadTask.swift */,
+				1A1000000000000000000007 /* AuthState.swift */,
+				1A1000000000000000000008 /* Platform.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		1A3000000000000000000006 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				1A1000000000000000000009 /* MenuBarView.swift */,
+				1A100000000000000000000A /* AuthView.swift */,
+				1A100000000000000000000B /* DownloadQueueView.swift */,
+				1A100000000000000000000C /* DownloadRowView.swift */,
+				1A100000000000000000000D /* AddDownloadSheet.swift */,
+				1A100000000000000000000E /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		1A3000000000000000000007 /* Helpers */ = {
+			isa = PBXGroup;
+			children = (
+				1A1000000000000000000017 /* Color+Hex.swift */,
+				1A100000000000000000000F /* KeychainHelper.swift */,
+				1A1000000000000000000010 /* FormatHelper.swift */,
+				1A1000000000000000000019 /* LaunchAtLogin.swift */,
+				1A1000000000000000000011 /* NSOpenPanel+Extension.swift */,
+			);
+			path = Helpers;
+			sourceTree = "<group>";
+		};
+		1A3000000000000000000008 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				1A1000000000000000000018 /* AppIcon.icns */,
+				1A1000000000000000000012 /* yt-dlp */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		6FC0FF482F8026A4005C9AF1 /* Recovered References */ = {
+			isa = PBXGroup;
+			children = (
+				1C0000000000000000000002 /* AppIntents.framework */,
+				1C0000000000000000000004 /* ServiceManagement.framework */,
+			);
+			name = "Recovered References";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1A4000000000000000000001 /* StreamDrop */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1A5000000000000000000003 /* Build configuration list for PBXNativeTarget "StreamDrop" */;
+			buildPhases = (
+				1A2000000000000000000002 /* Sources */,
+				1A2000000000000000000001 /* Frameworks */,
+				1A2000000000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StreamDrop;
+			packageProductDependencies = (
+				1B0000000000000000000002 /* TDLibKit */,
+			);
+			productName = StreamDrop;
+			productReference = 1A1000000000000000000015 /* StreamDrop.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1A4000000000000000000002 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 2640;
+				TargetAttributes = {
+					1A4000000000000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 1A5000000000000000000001 /* Build configuration list for PBXProject "StreamDrop" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1A3000000000000000000001;
+			packageReferences = (
+				1B0000000000000000000001 /* XCRemoteSwiftPackageReference "TDLibKit" */,
+			);
+			productRefGroup = 1A3000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1A4000000000000000000001 /* StreamDrop */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1A2000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A0000000000000000000013 /* Assets.xcassets in Resources */,
+				1A0000000000000000000018 /* AppIcon.icns in Resources */,
+				1A0000000000000000000012 /* yt-dlp in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1A2000000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A0000000000000000000001 /* StreamDropApp.swift in Sources */,
+				1A0000000000000000000002 /* TelegramClient.swift in Sources */,
+				1A0000000000000000000003 /* YtDlpClient.swift in Sources */,
+				1A0000000000000000000004 /* DownloadManager.swift in Sources */,
+				1A0000000000000000000005 /* SpeedTracker.swift in Sources */,
+				1A0000000000000000000006 /* DownloadTask.swift in Sources */,
+				1A0000000000000000000007 /* AuthState.swift in Sources */,
+				1A0000000000000000000008 /* Platform.swift in Sources */,
+				1A0000000000000000000009 /* MenuBarView.swift in Sources */,
+				1A000000000000000000000A /* AuthView.swift in Sources */,
+				1A000000000000000000000B /* DownloadQueueView.swift in Sources */,
+				1A000000000000000000000C /* DownloadRowView.swift in Sources */,
+				1A000000000000000000000D /* AddDownloadSheet.swift in Sources */,
+				1A000000000000000000000E /* SettingsView.swift in Sources */,
+				1A000000000000000000000F /* KeychainHelper.swift in Sources */,
+				1A0000000000000000000010 /* FormatHelper.swift in Sources */,
+				1A0000000000000000000011 /* NSOpenPanel+Extension.swift in Sources */,
+				1A0000000000000000000014 /* Color+Hex.swift in Sources */,
+				1A0000000000000000000019 /* LaunchAtLogin.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1A5000000000000000000002 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		1A5000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		1A5000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = StreamDrop/StreamDrop.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = StreamDrop/Info.plist;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.streamdrop.StreamDrop;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		1A5000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = StreamDrop/StreamDrop.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = StreamDrop/Info.plist;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.streamdrop.StreamDrop;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1A5000000000000000000001 /* Build configuration list for PBXProject "StreamDrop" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A5000000000000000000002 /* Debug */,
+				1A5000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1A5000000000000000000003 /* Build configuration list for PBXNativeTarget "StreamDrop" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A5000000000000000000005 /* Debug */,
+				1A5000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		1B0000000000000000000001 /* XCRemoteSwiftPackageReference "TDLibKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Swiftgram/TDLibKit";
+			requirement = {
+				kind = exactVersion;
+				version = "1.5.2-tdlib-1.8.62-af0cb1d3";
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1B0000000000000000000002 /* TDLibKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1B0000000000000000000001 /* XCRemoteSwiftPackageReference "TDLibKit" */;
+			productName = TDLibKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 1A4000000000000000000002 /* Project object */;
+}

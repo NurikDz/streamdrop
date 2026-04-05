@@ -1,0 +1,24 @@
+# Xcode
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+DerivedData/
+
+# Build / packaging
+build/
+*.dmg
+*.ipa
+*.dSYM.zip
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# SwiftPM (checkouts live under DerivedData when using Xcode; ignore local if any)
+.swiftpm/configuration/
+
+# Secrets — never commit
+.env
+*.pem
