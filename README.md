@@ -1,3 +1,4 @@
+#If this code helped you, please drop a ⭐ to support the project
 # StreamDrop
 
 macOS menu bar app for downloading files from **Telegram** (public post links or channel browse) and **video URLs** (YouTube, Twitch, TikTok, and many other sites). One popover shows the queue, progress, and settings. The app does not use the Dock.
